@@ -16,7 +16,7 @@
     "format:check": "prettier --check \"src/**/*.{astro,ts,js,css,md}\""
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.3",
     "@fontsource/domine": "^5.3.0",
     "@fontsource/fira-code": "^5.3.0",
